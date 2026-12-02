@@ -3,12 +3,12 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Jomari M. Candido — Computer Science graduate and full-stack web developer. Explore ZariZari, C’est Délicieux, ZolNutrition, B.Queue, Registrix, MediSched, ZolTrack and ResuMatch.">
+<meta name="description" content="Jomari M. Candido — Computer Science graduate and full-stack web developer. Explore ZariZari, C’est Délicieux, ZolNutrition, B.Queue, Registrix, MediSched, ZolTrack, ResuMatch and DocuGo.">
 <meta name="theme-color" content="#0e1013">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://jomaricandido.netlify.app/">
 <meta property="og:title" content="Jomari M. Candido · Developer Portfolio">
-<meta property="og:description" content="Full-stack web developer. Eight live web applications built with React, Next.js, TypeScript, NestJS, Express and Supabase.">
+<meta property="og:description" content="Full-stack web developer. Nine live web applications built with React, Next.js, TypeScript, Python, NestJS, Express and Supabase.">
 <meta property="og:image" content="https://jomaricandido.netlify.app/assets/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -127,6 +127,7 @@
       <button type="button" class="cf-card" data-index="5" aria-label="Show MediSched"><img src="assets/projects/medisched.webp" width="1600" height="800" alt=""></button>
       <button type="button" class="cf-card" data-index="6" aria-label="Show ZolTrack"><img src="assets/projects/zoltrack.webp" width="1600" height="800" alt=""></button>
       <button type="button" class="cf-card" data-index="7" aria-label="Show ResuMatch"><img src="assets/projects/resumatch.webp" width="1600" height="800" alt=""></button>
+      <button type="button" class="cf-card" data-index="8" aria-label="Show DocuGo"><img src="assets/projects/docugo.webp" width="1600" height="800" alt=""></button>
     </div>
     <div class="cf-info" aria-live="polite">
       <h3 id="cf-title">ZariZari</h3>
@@ -135,7 +136,7 @@
         <button class="text-btn" type="button" id="cf-details">Watch tour &amp; details <span aria-hidden="true">→</span></button>
         <a class="text-btn" id="cf-live" href="https://zarizari.netlify.app" target="_blank" rel="noopener">Live demo <span aria-hidden="true">↗</span></a>
       </div>
-      <div class="cf-nav"><button type="button" class="icon-btn" id="cf-prev" aria-label="Previous project"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 6-6 6 6 6"/></svg></button><span class="mono" id="cf-count">01 / 08</span><button type="button" class="icon-btn" id="cf-next" aria-label="Next project"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></button></div>
+      <div class="cf-nav"><button type="button" class="icon-btn" id="cf-prev" aria-label="Previous project"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 6-6 6 6 6"/></svg></button><span class="mono" id="cf-count">01 / 09</span><button type="button" class="icon-btn" id="cf-next" aria-label="Next project"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></button></div>
     </div>
   </div>
 
@@ -315,6 +316,28 @@
         <ul data-features><li>Match score computed from evidence, not guessed</li><li>Word-for-word quote checking against your resume</li><li>PDF read on your device; resume text never stored</li><li>Shareable results that expire in 30 days</li><li>Floating 3D resume sheets with light and dark themes</li></ul>
         <ul data-tech><li>Next.js</li><li>TypeScript</li><li>Tailwind CSS</li><li>Three.js</li><li>Gemini API</li><li>Supabase</li><li>Playwright</li></ul>
         <p data-links><a href="https://resumatch-ph.netlify.app">Live demo</a><a href="https://github.com/jomari18/resumatch">Source code</a></p>
+      </template>
+    </article>
+
+    <article class="project-row" data-project="docugo">
+      <span class="row-num mono">09</span>
+      <div class="row-body">
+        <h3>DocuGo</h3>
+        <p class="row-summary">Ask your PDFs in English or Taglish: every answer cites the page it came from, and it says so when the answer isn’t there.</p>
+        <p class="row-meta mono">Web application · AI document Q&amp;A (RAG)</p>
+        <ul class="row-tech" aria-label="Technologies"><li><span class="icon" data-icon="python"></span>Python</li><li><span class="icon" data-icon="fastapi"></span>FastAPI</li><li><span class="icon" data-icon="postgresql"></span>pgvector</li><li><span class="icon" data-icon="nextdotjs"></span>Next.js</li></ul>
+      </div>
+      <div class="row-actions"><button class="pill-btn" type="button" data-details>Details</button><a class="icon-btn" href="https://docugo.netlify.app" target="_blank" rel="noopener" aria-label="Open DocuGo live demo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a></div>
+      <template>
+        <img src="assets/projects/docugo.webp" alt="DocuGo answering a question about a Citizen’s Charter with a page citation">
+        <p class="detail-kicker">Web application · AI document Q&amp;A (RAG)</p>
+        <div class="case"><h4>The problem</h4><p>Government handbooks like a Citizen’s Charter run to hundreds of pages, and general AI chatbots answer questions about them confidently—even when the answer isn’t in the document.</p></div>
+        <div class="case"><h4>What I built</h4><p>A retrieval-augmented generation (RAG) app with a hand-built Python pipeline—no LangChain. FastAPI reads a PDF in memory, splits each page into overlapping chunks, embeds them with Gemini and stores them in Supabase pgvector. Each question retrieves the closest chunks and Gemini answers only from them, in English or Taglish, with a quote and page number for every claim. Visitors get a private, login-free workspace and a built-in 264-page DILG Citizen’s Charter to try.</p></div>
+        <div class="case"><h4>The hard part</h4><p>Making answers trustworthy and the demo safe. Every quote is checked word for word against the excerpt it cites—unverified answers become refusals. Document text is delimited and escaped against prompt injection, each workspace is isolated in SQL, uploads are deleted after 24 hours, and a signed Netlify proxy plus atomic daily limits keep the free Gemini quota from being drained. Deploying it surfaced that Gemini’s free tier rejects Render’s Singapore region, so the API runs in Oregon.</p></div>
+        <div class="case"><h4>Result</h4><p>A live app with an evaluation report on 34 questions: 96% answer accuracy, 93% citation correctness and 100% correct refusals for unanswerable and prompt-injection questions, plus 73 automated tests (including a real pgvector database) in GitHub Actions.</p></div>
+        <ul data-features><li>Answers cite document and page, with the exact quote</li><li>Refuses when the documents don’t cover the question</li><li>English and Taglish questions and answers</li><li>Private, login-free workspaces; uploads deleted after 24 hours</li><li>Evaluation report with retrieval, accuracy and refusal metrics</li></ul>
+        <ul data-tech><li>Python</li><li>FastAPI</li><li>Gemini API</li><li>pgvector</li><li>Supabase</li><li>Next.js</li><li>TypeScript</li><li>Tailwind CSS</li><li>pytest</li></ul>
+        <p data-links><a href="https://docugo.netlify.app">Live demo</a><a href="https://github.com/jomari18/docugo">Source code</a></p>
       </template>
     </article>
   </div>

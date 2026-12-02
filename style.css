@@ -159,6 +159,8 @@ ul,dl,dd{margin:0;padding:0;list-style:none}
 /* Icons via CSS masks so they follow the theme */
 .icon{display:inline-block;width:24px;height:24px;background:currentColor;-webkit-mask:var(--src) center/contain no-repeat;mask:var(--src) center/contain no-repeat}
 .icon[data-icon=react]{--src:url(assets/tech/react.svg)}
+.icon[data-icon=python]{--src:url(assets/tech/python.svg)}
+.icon[data-icon=fastapi]{--src:url(assets/tech/fastapi.svg)}
 .icon[data-icon=typescript]{--src:url(assets/tech/typescript.svg)}
 .icon[data-icon=javascript]{--src:url(assets/tech/javascript.svg)}
 .icon[data-icon=html5]{--src:url(assets/tech/html5.svg)}

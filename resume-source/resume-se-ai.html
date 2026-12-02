@@ -44,9 +44,9 @@
   </div>
 </header>
 
-<p class="summary">Computer Science graduate who builds and ships complete software, from database design and APIs to tested, deployed interfaces. Built ResuMatch, an LLM-powered resume matcher with schema-validated output, word-for-word evidence checks and prompt-injection safeguards, plus seven other live web applications on TypeScript, Node.js and PostgreSQL with automated tests and CI. Currently studying Python for AI engineering, with FastAPI, retrieval-augmented generation and LLM evaluation next.</p>
+<p class="summary">Computer Science graduate who builds and ships complete software, from database design and APIs to tested, deployed interfaces. Built two LLM applications: DocuGo, a Python RAG system that answers questions about PDFs with verified page citations, and ResuMatch, a resume matcher with schema-validated output and evidence checks, plus seven other live web applications on TypeScript, Node.js and PostgreSQL with automated tests and CI. Currently strengthening Python fundamentals by hand-coding exercises, with LLM evaluation and agents next.</p>
 
-<h2>AI Project</h2>
+<h2>AI Projects</h2>
 <div class="item">
   <div class="row"><strong>ResuMatch — AI resume and job matcher</strong><span class="meta">resumatch-ph.netlify.app</span></div>
   <p class="sub">Next.js · TypeScript · Gemini API · zod · Supabase PostgreSQL · Vitest · Playwright · GitHub Actions</p>
@@ -54,6 +54,15 @@
   <li>LLM output is constrained by a JSON schema and validated with zod; the match score is computed in code, not by the model, and every matched requirement must quote the resume word for word or it is downgraded and flagged.</li>
   <li>Prompt-injection containment (inputs delimited as data, closing tags neutralised), a provider-agnostic AIProvider interface, server-only secrets, and per-IP and site-wide daily limits enforced atomically in PostgreSQL.</li>
   <li>Resume text is never stored or logged; shared results are HMAC-signed and expire after 30 days; 201 automated tests in CI.</li></ul>
+</div>
+
+<div class="item">
+  <div class="row"><strong>DocuGo — Ask your PDFs, with page citations (RAG)</strong><span class="meta">docugo.netlify.app</span></div>
+  <p class="sub">Python · FastAPI · Gemini API · Supabase pgvector · Next.js · TypeScript · pytest · GitHub Actions</p>
+  <ul><li>Hand-built retrieval-augmented generation pipeline (no LangChain): in-memory PDF extraction, page-bounded overlapping chunks, Gemini embeddings in pgvector and cosine-similarity retrieval.</li>
+  <li>Answers only from retrieved excerpts in English or Taglish; every quote is verified against its excerpt in code and unsupported answers become refusals.</li>
+  <li>Evaluation on 34 questions: 96% answer accuracy, 93% citation correctness, 100% correct refusals for unanswerable and prompt-injection cases.</li>
+  <li>Private login-free workspaces isolated in SQL, 24-hour data deletion with pg_cron, signed proxy and atomic daily limits; 73 automated tests in CI.</li></ul>
 </div>
 
 <h2>Other Projects</h2>
@@ -77,9 +86,9 @@
 
 <h2>Skills</h2>
 <div class="skills">
-  <b>AI &amp; LLM</b><span>Gemini API, prompt design, JSON-schema structured output, zod validation, grounding with evidence checks, prompt-injection mitigation, provider-agnostic AI interfaces, rate limiting</span>
+  <b>AI &amp; LLM</b><span>Retrieval-augmented generation (embeddings, chunking, pgvector retrieval), LLM evaluation, Gemini API, prompt design, JSON-schema structured output, zod validation, grounding with evidence checks, prompt-injection mitigation, provider-agnostic AI interfaces, rate limiting</span>
   <b>Languages</b><span>TypeScript, JavaScript, SQL, Python (currently studying), C#, Java (coursework), HTML, CSS</span>
-  <b>Backend &amp; data</b><span>Node.js, NestJS and Express REST APIs, Socket.io, Prisma, PostgreSQL (constraints, transactions, RPC functions, row-level security), Supabase (Auth, Edge Functions, Storage)</span>
+  <b>Backend &amp; data</b><span>FastAPI (Python), Node.js, NestJS and Express REST APIs, Socket.io, Prisma, PostgreSQL (constraints, transactions, RPC functions, row-level security), Supabase (Auth, Edge Functions, Storage)</span>
   <b>Frontend</b><span>React, Next.js, Tailwind CSS, Vite, responsive and accessible UI, Capacitor for Android</span>
   <b>Engineering</b><span>Automated testing (Vitest, Playwright, Node test runner), GitHub Actions CI, Docker, Git, JWT sessions with refresh tokens, offline sync, Netlify, Render, Vercel</span>
 </div>

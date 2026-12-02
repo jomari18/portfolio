@@ -38,6 +38,7 @@ jobs:
           ping "ZolNutrition" "https://vceaixsnmqlwzddnhrqh.supabase.co" "foods" "sb_publishable_6-8kjQ7Qth90g-0ztaHLcA_vlTLJ0O6"
           ping "My Wall" "https://iqbexzgemabkupwfqhva.supabase.co" "posts" "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImlxYmV4emdlbWFia3Vwd2ZxaHZhIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTUxMTA0NDYsImV4cCI6MjExMDY4NjQ0Nn0.MlydSj1BnD9bxYyXPh2EnWaw5wuZC97sVc7oLBM7AP0"
           ping "Marketplace" "https://vtkduxroshzyfabwmpjp.supabase.co" "listings" "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InZ0a2R1eHJvc2h6eWZhYndtcGpwIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTUxMTkxNDcsImV4cCI6MjExMDY5NTE0N30.cIRD-oF2Hddtr7pASWUbRSbztUTSwiQ_CMwAKjRCQhc"
+          ping "DocuGo" "https://urwoivfhznlvdakrbcfd.supabase.co" "documents" "sb_publishable_aL9dBrZABoO1hIFCLDrOwg_qxqmEaNa"
           # ResuMatch's server route reads its own Supabase project; a 404 page still ran the lookup.
           rm_status=$(curl -s -o /dev/null -m 60 --retry 2 -w "%{http_code}" "https://resumatch-ph.netlify.app/r/keepalive000" || true)
           echo "ResuMatch: $rm_status"
